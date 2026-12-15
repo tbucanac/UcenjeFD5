@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Učenje HTML-a – Osnove za početnike</title>
+</head>
+<body>
+
+  <header>
+    <h1>Učenje HTML-a</h1>
+    <p>Jednostavan vodič za razumijevanje strukture web-stranica bez korištenja CSS-a.</p>
+    <nav aria-label="Glavna navigacija">
+      <ul>
+        <li><a href="#sto-je-html">Što je HTML?</a></li>
+        <li><a href="#osnovni-elementi">Osnovni elementi</a></li>
+        <li><a href="#tablica-oznaka">Pregled oznaka</a></li>
+        <li><a href="#kontakt-obrazac">Brzi upit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article id="sto-je-html">
+      <h2>Što je HTML?</h2>
+      <p>
+        <strong>HTML</strong> (<em>HyperText Markup Language</em>) označni je jezik kojim se definira
+        struktura i značenje sadržaja na webu. Svaki dokument započinje deklaracijom
+        <code>&lt;!DOCTYPE html&gt;</code> koja pregledniku govori da koristi HTML5 standard.
+      </p>
+      <p>
+        HTML sam po sebi ne određuje boje, raspored ni tipografiju – to je uloga CSS-a. Njegov je
+        zadatak jasno označiti naslove, odlomke, popise, tablice, slike i obrasce.
+      </p>
+    </article>
+
+    <section id="osnovni-elementi">
+      <h2>Osnovni elementi i semantika</h2>
+      <p>Semantičke oznake pomažu preglednicima, čitačima zaslona i tražilicama razumjeti ulogu svakog dijela stranice:</p>
+      <ol>
+        <li><code>&lt;header&gt;</code> – uvodni dio stranice ili sekcije, često s naslovom i navigacijom.</li>
+        <li><code>&lt;nav&gt;</code> – blok s navigacijskim poveznicama.</li>
+        <li><code>&lt;main&gt;</code> – glavni, jedinstveni sadržaj dokumenta.</li>
+        <li><code>&lt;article&gt;</code> – samostalna cjelina (npr. članak ili lekcija).</li>
+        <li><code>&lt;footer&gt;</code> – podnožje s informacijama o autoru, autorskim pravima ili poveznicama.</li>
+      </ol>
+
+      <h3>Primjer isječka HTML koda</h3>
+      <pre><code>&lt;p&gt;Ovo je &lt;strong&gt;važan&lt;/strong&gt; odlomak teksta.&lt;/p&gt;</code></pre>
+    </section>
+
+    <section id="tablica-oznaka">
+      <h2>Pregled korisnih HTML oznaka</h2>
+      <table>
+        <caption>Česte oznake pri učenju HTML-a</caption>
+        <thead>
+          <tr>
+            <th scope="col">Oznaka</th>
+            <th scope="col">Namjena</th>
+            <th scope="col">Vrsta</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>&lt;h1&gt;</code> – <code>&lt;h6&gt;</code></td>
+            <td>Hijerarhija naslova i podnaslova</td>
+            <td>Blokovski</td>
+          </tr>
+          <tr>
+            <td><code>&lt;p&gt;</code></td>
+            <td>Odlomak teksta</td>
+            <td>Blokovski</td>
+          </tr>
+          <tr>
+            <td><code>&lt;a&gt;</code></td>
+            <td>Hiperpoveznica na drugu stranicu ili sekciju</td>
+            <td>Linijski</td>
+          </tr>
+          <tr>
+            <td><code>&lt;ul&gt;</code> / <code>&lt;ol&gt;</code></td>
+            <td>Neuređeni i uređeni popisi stavki (<code>&lt;li&gt;</code>)</td>
+            <td>Blokovski</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="kontakt-obrazac">
+      <h2>Brzi upit za vježbu</h2>
+      <form action="#" method="get">
+        <fieldset>
+          <legend>Podaci polaznika</legend>
+          <p>
+            <label for="ime">Ime:</label><br>
+            <input type="text" id="ime" name="ime" required>
+          </p>
+          <p>
+            <label for="razina">Trenutačna razina znanja:</label><br>
+            <select id="razina" name="razina">
+              <option value="pocetnik">Početnik</option>
+              <option value="srednji">Srednja razina</option>
+              <option value="napredni">Napredna razina</option>
+            </select>
+          </p>
+          <p>
+            <button type="submit">Pošalji</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Materijal za učenje HTML-a • Valjana HTML5 struktura bez CSS-a</p>
+  </footer>
+
+</body>
+</html>
