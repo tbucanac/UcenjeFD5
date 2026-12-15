@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vježba: Osnovni HTML5 i atributi</title>
+</head>
+<body>
+
+    <!-- 1. ZAGLAVLJE I NAVIGACIJA (Semantički elementi i sidra) -->
+    <header id="vrh">
+        <h1>Moj prvi HTML5 projekt</h1>
+        <p>Primjer stranice koja koristi <strong>isključivo HTML oznake</strong> i atribute, bez stiliziranja.</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#tekst">Tekst i liste</a></li>
+                <li><a href="#mediji">Slike i poveznice</a></li>
+                <li><a href="#tablica">Tablica</a></li>
+                <li><a href="#forma">Kontakt forma</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- GLAVNI SADRŽAJ -->
+    <main>
+
+        <!-- 2. TEKST, NASLOVI I LISTE -->
+        <section id="tekst">
+            <h2>1. Rad s tekstom i listama</h2>
+            <p>
+                HTML služi za definiranje <em>strukture</em> sadržaja. Ovdje koristimo oznaku 
+                <abbr title="HyperText Markup Language">HTML</abbr> za označavanje kratica, 
+                kao i <mark>isticanje važnog teksta</mark>.
+            </p>
+            
+            <blockquote cite="https://www.w3.org/">
+                "Web je dizajniran da bude univerzalan i dostupan svima."
+            </blockquote>
+
+            <h3>Što danas učimo (uređena lista):</h3>
+            <ol type="1">
+                <li>Osnovnu strukturu dokumenta (<code>&lt;!DOCTYPE html&gt;</code>)</li>
+                <li>Atribute oznaka (npr. <code>href</code>, <code>src</code>, <code>alt</code>)</li>
+                <li>Izradu tablica i obrazaca</li>
+            </ol>
+
+            <h3>Potrebni alati (neuređena lista):</h3>
+            <ul>
+                <li>Uređivač koda (npr. VS Code)</li>
+                <li>Web preglednik (Chrome, Firefox, Edge...)</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- 3. SLIKE I POVEZNICE -->
+        <section id="mediji">
+            <h2>2. Slike i vanjske poveznice</h2>
+            <p>
+                Poveznica koja se otvara u novom tabu koristi atribut <code>target="_blank"</code>: 
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">
+                    MDN HTML Dokumentacija
+                </a>.
+            </p>
+
+            <!-- Oznaka figure spaja sliku i njezin opis -->
+            <figure>
+                <img src="https://via.placeholder.com/400x200.png?text=Primjer+HTML+Slike" 
+                     alt="Sivi pravokutnik koji predstavlja primjer slike na web stranici" 
+                     width="400" 
+                     height="200">
+                <figcaption>Slika 1: Primjer korištenja atributa src, alt, width i height.</figcaption>
+            </figure>
+        </section>
+
+        <hr>
+
+        <!-- 4. TABLICE -->
+        <section id="tablica">
+            <h2>3. Prikaz podataka u tablici</h2>
+            <p>Atribut <code>border="1"</code> je zastario, ali se u čistom HTML-u često koristi za brzi prikaz rubova:</p>
+            
+            <table border="1">
+                <caption>Pregled osnovnih HTML oznaka</caption>
+                <thead>
+                    <tr>
+                        <th>Oznaka</th>
+                        <th>Značenje</th>
+                        <th>Česti atributi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>&lt;a&gt;</code></td>
+                        <td>Poveznica (link)</td>
+                        <td><code>href</code>, <code>target</code>, <code>title</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;img&gt;</code></td>
+                        <td>Slika</td>
+                        <td><code>src</code>, <code>alt</code>, <code>width</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;input&gt;</code></td>
+                        <td>Polje za unos u formi</td>
+                        <td><code>type</code>, <code>name</code>, <code>placeholder</code>, <code>required</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- 5. OBRASCI (FORME) -->
+        <section id="forma">
+            <h2>4. Interaktivni obrazac (Forma)</h2>
+            <p>Ovdje su prikazani različiti tipovi polja i validacijski atributi.</p>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Osobni podaci</legend>
+
+                    <label for="ime">Ime i prezime:</label><br>
+                    <input type="text" id="ime" name="ime" placeholder="Unesite svoje ime" required minlength="3"><br><br>
+
+                    <label for="email">E-mail adresa:</label><br>
+                    <input type="email" id="email" name="email" placeholder="primjer@domena.hr" required><br><br>
+
+                    <label for="godine">Godine iskustva (0-10):</label><br>
+                    <input type="number" id
