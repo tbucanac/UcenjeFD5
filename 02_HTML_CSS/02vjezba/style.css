@@ -1,0 +1,24 @@
+ h1{
+            color: red;
+            background-color: #85CED1;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin: 2rem;
+            padding: 2rem;
+            border-bottom: 5px solid blue;
+        }
+
+        div{
+            color: blueviolet;
+        }
+
+        p{
+            color: blue;
+        }
+
+        .bitno{
+            background-color: yellow;
+        }
+
+        #k1{
+            font-size: 2rem;
+        }

@@ -4,20 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
     <style>
-        h1{
-            color: red;
-            background-color: #85CED1;
-            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-            margin: 2rem;
-            padding: 2rem;
-            border-bottom: 5px solid blue;
-        }
+ p{
+    color: red;
+    padding: 5em;
+ }
     </style>
 </head>
 <body>
     <h1>
         Edunova
     </h1>
+    <div class="bitno">
+        Prvi tekst
+    </div>
+    <div id="k1">
+        Drugi tekst
+    </div>
+    <p class="bitno" style="padding: 2em;">
+        Treći tekst
+    </p>
+
+    <script>
+        document.getElementById('k1').style.color='green'
+    </script>
 </body>
 </html>
