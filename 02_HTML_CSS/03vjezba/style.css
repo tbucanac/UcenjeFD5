@@ -1,0 +1,21 @@
+body{
+    background-color: antiquewhite;
+}
+
+.sredina{
+    text-align: center;
+    color: blue;
+}
+
+div#sadrzaj{
+    font-family: sans-serif;
+}
+
+#sadrzaj > p > b{
+    font-size: 2rem;
+}
+
+#sadrzaj > p > u{
+    color: red;
+
+/* */
