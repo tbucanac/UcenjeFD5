@@ -1,0 +1,198 @@
+/* Osnovno oblikovanje (bez zabranjenih elemenata, fokus na tražena CSS svojstva) */
+body {
+    color: #1f2933;
+    visibility: visible;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    font-variant: normal;
+    font-kerning: normal;
+    font-language-override: "HRV";
+    font-optical-sizing: auto;
+    font-palette: normal;
+    font-size-adjust: none;
+    font-smooth: auto;
+    font-stretch: normal;
+    font-synthesis: weight style small-caps;
+    font-synthesis-small-caps: auto;
+    font-synthesis-style: auto;
+    font-synthesis-weight: auto;
+    font-variant-alternates: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-emoji: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: lining-nums;
+    font-variant-position: normal;
+    font-variation-settings: normal;
+    text-align: left;
+    text-align-last: left;
+    text-decoration: none;
+    text-decoration-color: currentColor;
+    text-decoration-line: none;
+    text-decoration-skip-ink: auto;
+    text-decoration-style: solid;
+    text-decoration-thickness: auto;
+    text-emphasis: none;
+    text-emphasis-color: #0b4f6c;
+    text-emphasis-position: over right;
+    text-emphasis-style: none;
+    text-indent: 0;
+    text-justify: auto;
+    text-orientation: mixed;
+    text-overflow: clip;
+    text-rendering: optimizeLegibility;
+    text-shadow: none;
+    text-transform: none;
+    text-underline-offset: auto;
+    text-underline-position: auto;
+    letter-spacing: 0.01em;
+    word-spacing: 0.05em;
+    line-height: 1.6;
+    white-space: normal;
+    white-space-collapse: collapse;
+    word-break: normal;
+    hanging-punctuation: none;
+    hyphenate-character: "-";
+    hyphenate-limit-chars: 6 3 2;
+    hyphens: auto;
+    initial-letter: normal;
+    line-break: auto;
+    text-autospace: normal;
+    text-box: normal;
+    text-box-edge: auto;
+    text-box-trim: none;
+    text-wrap: wrap;
+    text-wrap-mode: wrap;
+    text-wrap-style: auto;
+    direction: ltr;
+    unicode-bidi: normal;
+    writing-mode: horizontal-tb;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f7f8;
+}
+
+hgroup {
+    border-bottom: 3px solid #0b4f6c;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font: bold 2.6em/1.2 "Trebuchet MS", Arial, sans-serif;
+    color: #0b4f6c;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    text-shadow: 2px 2px 4px rgba(11, 79, 108, 0.25);
+    text-wrap-style: balance;
+    margin: 0;
+}
+
+h2 {
+    color: #145c7a;
+    font-variant-caps: small-caps;
+    text-decoration-line: underline;
+    text-decoration-color: #d97706;
+    text-decoration-style: solid;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-underline-position: under;
+    margin-top: 28px;
+}
+
+h3 {
+    font-style: italic;
+    color: #334e68;
+    word-spacing: 0.15em;
+}
+
+h4 {
+    font-weight: 700;
+    text-decoration: underline wavy #0b4f6c;
+    text-decoration-skip-ink: none;
+}
+
+h5 {
+    font-size: 0.95em;
+    letter-spacing: 0.06em;
+    text-transform: capitalize;
+}
+
+h6 {
+    font-size: 0.85em;
+    color: #627d98;
+    font-variant-numeric: oldstyle-nums;
+}
+
+.uvod {
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+    text-indent: 2em;
+    hyphens: auto;
+}
+
+.istaknuto-naglasak {
+    text-emphasis: filled circle #d97706;
+    text-emphasis-color: #d97706;
+    text-emphasis-style: dot;
+    text-emphasis-position: over right;
+}
+
+.vertikalni-natpis {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    float: right;
+    background: #e1eff6;
+    padding: 10px 6px;
+    margin-left: 15px;
+    color: #0b4f6c;
+    font-weight: bold;
+    letter-spacing: 0.15em;
+}
+
+.obrnuti-tekst {
+    direction: rtl;
+    unicode-bidi: bidi-override;
+    display: inline-block;
+    color: #627d98;
+}
+
+.kratki-red {
+    width: 260px;
+    white-space: nowrap;
+    white-space-collapse: collapse;
+    text-wrap-mode: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    background: #e6ecf0;
+    padding: 6px 10px;
+}
+
+.prvo-slovo::first-letter {
+    initial-letter: 2;
+    font-weight: bold;
+    color: #0b6c33;
+    margin-right: 4px;
+}
+
+pre {
+    white-space: pre-wrap;
+    background: #1f2933;
+    color: #f4f7f8;
+    padding: 12px;
+    font-family: "Courier New", monospace;
+}
+
+.skriveno {
+    visibility: hidden;
+}
+
+a {
+    color: #0b4f6c;
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+}

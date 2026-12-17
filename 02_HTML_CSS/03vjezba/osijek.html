@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osijek – Grad na Dravi</title>
+    <link rel="stylesheet" href="stil.css">
+    <link rel="icon" href="data:,">
+
+    
+</head>
+<body>
+
+    <div class="vertikalni-natpis">OSIJEK</div>
+
+    <hgroup>
+        <h1>Osijek</h1>
+        <p><em>Grad na Dravi i središte istočne Hrvatske</em></p>
+    </hgroup>
+
+    <p class="uvod prvo-slovo">
+        <dfn id="def-osijek">Osijek</dfn> je najveći grad u Slavoniji i četvrti po veličini grad u Republici Hrvatskoj. Smješten je na desnoj obali rijeke Drave, svega <strong>22 kilometra</strong> od njezina ušća u Dunav. Poznat je po svojim zelenim parkovima, secesijskoj arhitekturi i gostoljubivim stanovnicima.
+    </p>
+
+    <hr>
+
+    <h2>Povijest i Tvrđa</h2>
+    <p>
+        Najstariji očuvani dio grada jest barokna <mark class="istaknuto-naglasak">Tvrđa</mark>, izgrađena u 18. stoljeću za vrijeme <abbr title="Habsburška Monarhija">HM</abbr>. Prvi pisani spomen imena grada datira iz <time datetime="1196">1196. godine</time>.
+    </p>
+    <p>
+        Zanimljivost: Stari rimski naziv za naselje na ovom mjestu bio je <b>Mursa</b>, dok se rijeka Drava na latinskom zvala <i>Dravus</i>. Danas se ponegdje u šali čuje i <span class="obrnuti-tekst">kesiO</span> kada se gleda odraz imena u vodi.
+    </p>
+
+    <h3>Znamenitosti i šetnice</h3>
+    <p>
+        Uz <a href="#info">Pješački most</a> (simbol grada) i rijeku Dravu pruža se duga šetnica zvana <u>Promenada</u>. Neke starije tvornice i objekti više ne rade (<s title="nekadašnja namjena">stari paromlin</s>), ali grad neprestano raste.
+    </p>
+
+    <div class="kratki-red" title="Puni naziv: Osječko-baranjska županija, Hrvatska">
+        Osječko-baranjska županija, Republika Hrvatska
+    </div>
+
+    <h4>Klima i zemljopisni podaci</h4>
+    <p>
+        Grad leži na približno <data value="94">94 m</data> nadmorske visine. Kemijska oznaka za čistu dravsku vodu u kojoj se Osječani ljeti kupaju na Copacabani je H<sub>2</sub>O, a površina šireg gradskog područja iznosi oko 171 km<sup>2</sup>.
+    </p>
+
+    <h5>Tradicionalni izgovor i bilješka</h5>
+    <p>
+        Ime grada u japanskom pismu zapisuje se kao
+        <ruby>
+            オシエク <rp>(</rp><rt>Oshieku</rt><rp>)</rp>
+        </ruby>.
+        Za korisnike koji govore različitim jezicima, ime <bdi>Osijek</bdi> ostaje isto, a s pomoću elementa <code>bdo</code> možemo ga prikazati i s desna ulijevo: <bdo dir="rtl">Osijek</bdo>.
+    </p>
+
+    <h6>Duga riječ za test prijeloma</h6>
+    <p>
+        Slavonska riječ za ljubitelja tradicije: Osječko<wbr>baranjsko<wbr>slavonski duh.
+    </p>
+
+    <hr>
+
+    <h2 id="info">Tehnički kutak o gradu</h2>
+    <p>
+        <small>Napomena: Sljedeći blok služi kao primjer programskog prikaza osnovnih podataka o gradu.</small>
+    </p>
+
+    <pre><code>let grad = "Osijek";
+let rijeka = "Drava";
+let stanovnika = <var>n</var>;</code></pre>
+
+    <p>
+        Ako u pretraživač upišete <kbd>Ctrl</kbd> + <kbd>F</kbd> i potražite riječ <code>Tvrđa</code>, dobit ćete ispis:
+        <samp>Pronađen 1 rezultat na stranici.</samp>
+    </p>
+
+    <p id="status-poruka">Učitavanje pozdrava iz Osijeka...</p>
+    <p class="skriveno">Ova je poruka namjerno skrivena pomoću svojstva visibility: hidden.</p>
+
+    <script>
+        const status = document.getElementById("status-poruka");
+        const vrijeme = new Date().toLocaleTimeString("hr-HR");
+        status.innerHTML = "Pozdrav iz Osijeka! <br>Trenutno vrijeme na vašem uređaju je: <strong>" + vrijeme + "</strong>.";
+    </script>
+
+</body>
+</html>
