@@ -1,0 +1,81 @@
+body{
+background-color: antiquewhite;
+}
+
+.desno{
+    float: left;
+}
+
+.clear{
+    clear: both;
+}
+
+#izbornik{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    
+
+}
+
+#izbornik >li{
+/* border: 1px solid blue; */
+padding: 20px;
+}
+
+#izbornik > li > a{
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    padding-bottom: 10px;
+}
+
+#izbornik > li > a:hover{
+    border-bottom: 4px solid orange;
+}
+
+/* AI CSS za primjer float*/
+
+.plavi-okvir {
+    float: left;
+    width: 120px;
+    height: 120px;
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+    line-height: 120px; /* Centriranje teksta po vertikali */
+    margin-right: 15px;   /* Razmak između okvira i teksta */
+    margin-bottom: 10px;  /* Razmak ispod okvira */
+}
+
+.sadrzaj p {
+    font-family: sans-serif;
+    line-height: 1.6;
+}
+
+/* AI primjer za flex */
+
+/* Glavni spremnik (container) pretvaramo u Flexbox */
+.flex-container {
+  display: flex;
+  justify-content: space-between; /* Ravnomjerno raspoređuje kartice s razmakom između */
+  align-items: center; /* Centrira kartice po vertikali */
+  flex-wrap: wrap; /* Omogućuje prelazak u novi red ako nema dovoljno prostora */
+  gap: 20px; /* Dodaje uredan razmak između kartica */
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+/* Izgled pojedinačne kartice */
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  flex: 1; /* Svaka kartica zauzima jednaki dio raspoloživog prostora */
+  min-width: 200px; /* Minimalna širina prije nego što prijeđu u novi red */
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  color: #333;
+}
